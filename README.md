@@ -52,7 +52,7 @@ Follow these steps to set up and run the project:
 
 - Clone the repository using Git:
   ```bash
-  git clone https://github.com/francis-njenga/Face-Recognition-Attendance-System.git
+  git clone https://github.com/Muhammad-SE-Eng/Face-Recognition-Attendance-System.git
   ```
   -Download zip file
 
@@ -132,10 +132,4 @@ As a lecturer:
 This project is licensed under the MIT License.
 
 📧 Support
-For any issues or inquiries, feel free to reach out via email: [Francis Njenga](mailto:rajeynj@gmail.com).
-
-### Visit My Website
-
-https://www.frankcodes.tech
-
-You can send donations to my PayPal account: rajeynjenga@gmail.com
+For any issues or inquiries, feel free to reach out via email: [Ghulam Muhammad](siyalsb786@gmail.com).
